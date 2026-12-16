@@ -1,0 +1,14 @@
+.npm-cache/
+node_modules/
+dist/
+coverage/
+.env*
+!.env.example
+*.log
+.code0/
+.agents/
+.codex/
+.vscode/
+*.tsbuildinfo
+test-results/
+playwright-report/

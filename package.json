@@ -1,0 +1,30 @@
+{
+  "name": "incidentops",
+  "private": true,
+  "workspaces": [
+    "shared",
+    "server",
+    "client"
+  ],
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "build": "npm run typecheck && vite build client && esbuild server/src/index.ts --bundle --platform=node --packages=external --format=esm --outfile=dist/index.js",
+    "test:api": "vitest run server",
+    "test:client": "vitest run client",
+    "test": "vitest run",
+    "seed": "tsx server/src/seed.ts",
+    "dev:server": "tsx server/src/index.ts",
+    "dev:client": "vite client",
+    "start": "node dist/index.js"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3",
+    "@types/node": "^24",
+    "vitest": "^4",
+    "tsx": "^4",
+    "esbuild": "latest",
+    "prettier": "^3",
+    "playwright": "latest"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "name": "client",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "react": "^19",
+    "react-dom": "^19",
+    "react-router-dom": "^7",
+    "recharts": "^3",
+    "react-is": "^19",
+    "lucide-react": "latest",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "@testing-library/react": "^16",
+    "@testing-library/user-event": "^14",
+    "jsdom": "latest",
+    "vite": "latest",
+    "@vitejs/plugin-react": "latest",
+    "tailwindcss": "^4",
+    "@tailwindcss/vite": "^4",
+    "@radix-ui/react-slot": "latest"
+  }
+}

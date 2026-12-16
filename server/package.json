@@ -1,0 +1,19 @@
+{
+  "name": "server",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "mongoose": "^9",
+    "express": "^5",
+    "bcryptjs": "^3",
+    "jsonwebtoken": "^9",
+    "cookie-parser": "^1",
+    "express-rate-limit": "^8",
+    "dotenv": "^17",
+    "@types/express": "^5",
+    "@types/cookie-parser": "^1",
+    "@types/jsonwebtoken": "^9",
+    "supertest": "^7",
+    "@types/supertest": "^6"
+  }
+}
